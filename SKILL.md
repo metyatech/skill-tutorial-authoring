@@ -170,36 +170,19 @@ retention or transfer outcome. Fading and mixed instruction can support both.
 
 ## Cognitive-load framing used by this skill
 
-Use Sweller, van Merriënboer & Paas (2019) as the operational baseline rather
-than the older three-additive-load shorthand. Also account for the 2025 Kalyuga
-& Plass **goal-driven revision proposal**: whether a demand is useful or
-extraneous can depend on the instructional goal, learner prior knowledge,
-motivation, and affect. Treat that proposal as an important extension, not
-settled consensus.
+Apply the 2019 cognitive-load baseline and the 2025 goal-driven revision as a
+proposal, not settled consensus. See the [research foundation](references/research-foundations.md#cognitive-load-framing-used-by-this-skill)
+for the definitions and evidence boundaries.
 
-- **Intrinsic load** depends on interacting task elements relative to learner
-  expertise and the goal being pursued. Manage it through sequencing,
-  pre-training when needed, worked examples, and appropriate segmentation.
-- **Extraneous load** comes from avoidable processing relative to the current
-  instructional goal. Reduce unnecessary search, split attention, irrelevant
-  detail, confusing navigation, and role-less duplication.
-- **Germane processing** is not a third independent load to maximise. Create
-  room for useful retrieval, self-explanation, practice, and feedback after
-  avoidable demands are controlled.
-
-Reduce avoidable processing relative to the goal so learners can use capacity
-for learning-relevant thinking. Retrieval, self-explanation, problem solving,
-choosing, debugging, adapting, and transfer may be productive difficulty.
-Do not remove them merely to lower reported effort.
-
-When tactics conflict: identify the instructional goal first, reduce avoidable
-processing relative to that goal, manage task complexity for the learner, then
-add learning-relevant activity that still fits available capacity. Consider
-motivation and affect when they materially change the learner's ability or
-willingness to engage with the task.
-
-See [references/research-foundations.md](references/research-foundations.md)
-for sources and limits.
+- Manage interacting task elements relative to learner expertise and goal via
+  sequencing, pre-training when useful, worked examples and segmentation.
+- Reduce avoidable search, split attention, irrelevant detail and confusing
+  navigation; do not maximize a separate additive germane load.
+- Preserve productive difficulty (retrieval, explanation, problem solving,
+  decisions, debugging and transfer). Consider motivation and affect when they
+  materially affect engagement or ability to engage.
+- Resolve conflicts by the intended outcome, reducing avoidable processing
+  before selecting learning-relevant demands that fit available capacity.
 
 ## Controlled visual comparisons
 

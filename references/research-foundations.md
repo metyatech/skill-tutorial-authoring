@@ -575,6 +575,12 @@ have to search or remember one source while locating the other. This applies
 when two sources genuinely correspond; it is not a reason to create a visual
 for an otherwise clear text/code action.
 
+Schroeder and Cenkci (2018) synthesized spatial split-attention and contiguity
+comparisons in multimedia learning. Integrating corresponding text and diagrams
+under split-attention conditions can improve learning. This supports reducing
+unnecessary integration/search, not a prescribed Course Docs code/UI layout.
+See [the meta-analysis](https://doi.org/10.1007/s10648-018-9435-9).
+
 ### Temporal contiguity
 
 Synchronise corresponding words and visuals in media with a time axis, such as
@@ -706,6 +712,13 @@ Use cues to direct attention toward structure and task-relevant information.
 Signals may include visual callouts, a concise goal, an exact value, or a key
 UI identity. Signaling density must be scaled to the task and learner; do not
 turn a numeric bold-count threshold into a learning-science law.
+
+Richter, Scheiter, and Eitel (2016) synthesized studies of cues linking text
+and pictures in multimedia learning. Their findings support relevant mapping
+cues, with learner prior knowledge as a boundary condition, not decorative
+emphasis or a specific code/UI/output layout. Applying these findings to that
+mapping is a bounded Course Docs synthesis.
+See [the meta-analysis](https://doi.org/10.1016/j.edurev.2015.12.003).
 
 ### Pre-training
 
